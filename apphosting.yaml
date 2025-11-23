@@ -1,0 +1,16 @@
+# Settings to manage and configure a Firebase App Hosting backend.
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  # Increase this value if you'd like to automatically spin up
+  # more instances in response to increased traffic.
+  maxInstances: 1
+  # Set a timeout for server actions to prevent long-running AI operations from failing.
+  # The default is 60s. Let's increase it to 120s.
+  timeoutSeconds: 120
+
+# Add a cron job to keep the instance warm to reduce cold starts.
+# cron:
+#   - schedule: "every 5 minutes"
+#     http:
+#       path: "/"

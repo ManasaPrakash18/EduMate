@@ -1,0 +1,125 @@
+
+
+
+.rbc-calendar {
+    @apply font-body bg-card text-card-foreground h-full flex flex-col;
+}
+
+.rbc-toolbar {
+    @apply mb-4 flex-shrink-0;
+}
+
+.rbc-toolbar button {
+    @apply text-sm font-medium transition-colors;
+}
+
+.rbc-btn-group > button:first-child {
+    @apply rounded-l-md;
+}
+.rbc-btn-group > button:last-child {
+    @apply rounded-r-md;
+}
+
+.rbc-btn-group button {
+    @apply px-3 py-1.5 border border-input;
+}
+
+.rbc-toolbar button:hover, .rbc-toolbar button:focus {
+    @apply bg-accent text-accent-foreground;
+}
+
+.rbc-toolbar button.rbc-active, .rbc-toolbar button.rbc-active:hover {
+     @apply bg-primary text-primary-foreground;
+}
+
+.rbc-month-view, .rbc-time-view, .rbc-agenda-view {
+    @apply border-none flex-grow;
+}
+
+.rbc-month-header, .rbc-time-header-content {
+    @apply border-b border-border;
+}
+
+.rbc-header {
+    @apply p-2 text-center font-semibold text-muted-foreground;
+}
+
+.rbc-time-view .rbc-header {
+    @apply border-l border-border;
+}
+.rbc-time-view .rbc-header:first-child {
+    @apply border-l-0;
+}
+
+.rbc-row-content {
+    min-height: 1.5rem;
+}
+
+.rbc-day-bg {
+    @apply border-l border-border;
+}
+.rbc-day-bg:first-child {
+    @apply border-l-0;
+}
+
+.rbc-month-row {
+    @apply flex-grow border-t border-border;
+}
+.rbc-month-row:first-child {
+    @apply border-t-0;
+}
+
+
+.rbc-today {
+    @apply bg-secondary;
+}
+
+.rbc-time-view .rbc-time-gutter {
+    @apply border-r border-border;
+}
+
+.rbc-timeslot-group {
+    @apply border-b border-border;
+}
+
+.rbc-time-gutter .rbc-timeslot-group {
+    @apply border-b-0;
+}
+
+.rbc-event, .rbc-day-slot .rbc-background-event {
+    @apply p-1 text-xs rounded-md;
+}
+
+.rbc-event-custom {
+    @apply transition-colors duration-200 border-l-4;
+}
+
+.rbc-event-custom.rbc-selected {
+    @apply ring-2 ring-ring ring-offset-2;
+}
+
+
+.rbc-event-label {
+    @apply font-bold;
+}
+
+.rbc-slot-selecting .rbc-event {
+    @apply bg-primary/20 !important;
+}
+
+.rbc-show-more {
+    @apply text-primary underline text-xs;
+}
+
+.rbc-off-range-bg {
+    @apply bg-muted/30;
+}
+
+.rbc-event-continues-prior {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.rbc-event-continues-after {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
